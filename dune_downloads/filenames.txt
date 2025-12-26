@@ -1,0 +1,18 @@
+accuracy excluding outlier markets
+brier score by total volume
+brier score trend half month buckets 1 day
+brier score trend half month buckets 12hr
+brier scores by total volume excluding extreme odds 1 day
+brier scores excluding extreme odds 1d
+brier scores excluding extreme odds 12hr
+brier scores last 2 weeks 1 day
+brier scores last 2 weeks 12hr
+expected vs actual 4 hrs before
+expected vs actual 12 hrs before
+percent predicted correctly by timeframe
+percent resolved yes in 5% buckets
+percentage of outcomes
+sporting event accuracy by timeframe
+sporting market accuracy after start time
+total brier score 1 day
+total brier score 12hr

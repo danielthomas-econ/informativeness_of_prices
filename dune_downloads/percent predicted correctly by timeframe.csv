@@ -1,0 +1,6 @@
+time_frame,total_markets,correct_predictions,percent_predicted_correctly
+4h_before,63083,60026,95.2
+1m_before,8265,7543,91.3
+12h_before,56808,51010,89.8
+1w_before,20368,18116,88.9
+1d_before,52082,46136,88.6

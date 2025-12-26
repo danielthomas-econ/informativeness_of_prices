@@ -1,0 +1,5 @@
+time_frame,total_markets,correct_predictions,percent_predicted_correctly
+1h_after_start,6039,4855,80.4
+game_start_time,5997,4212,70.2
+1d_before,2088,1363,65.3
+6h_before,5816,3674,63.2
